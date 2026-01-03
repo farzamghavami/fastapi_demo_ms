@@ -1,0 +1,25 @@
+
+git NameMS:
+git clone https://.../imp_bknd_NameMS.git
+cd imp_bknd_NameMS
+
+http://...:port/docs/
+
+# *************************************************************************************************************
+
+C:\1_zahra\...\fastapi_structure>python -m venv venv
+C:\1_zahra\...\fastapi_structure>venv\Scripts\activate
+(venv) C:\1_zahra\...\fastapi_structure>pip install -r requirements/development.txt
+
+(venv) C:\1_zahra\...\fastapi_structure>mkdir ProjectNameMS
+(venv) C:\1_zahra\...\fastapi_structure>New-Item ProjectNameMS/__init__.py -ItemType File
+
+
+uvicorn runserver:application --reload
+uvicorn runserver:application --reload --reload-dir=.
+
+http://127.0.0.1:8000/docs
+
+
+
+

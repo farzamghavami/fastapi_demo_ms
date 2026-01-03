@@ -1,0 +1,41 @@
+version: "3.9"
+
+services:
+  demo_api:
+    build: .
+    container_name: demo_api
+    command: /app/entrypoint.sh
+    env_file:
+      - requirements/development.env
+    ports:
+      - "8000:8000"
+      - "50051:50051"
+    volumes:
+      - .:/app
+      - /app/__pycache__
+      - /app/.venv
+    depends_on:
+      - demo_redis
+      - demo_mongo
+    restart: unless-stopped
+
+  demo_redis:
+    image: redis:7.2.3-alpine3.18
+    container_name: demo_redis
+    restart: unless-stopped
+
+  demo_mongo:
+    image: mongo:7.0.4-jammy
+    container_name: demo_mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - demo_mongo_data:/data/db
+
+volumes:
+  demo_mongo_data:
+
+networks:
+  default:
+    name: demo-net

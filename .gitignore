@@ -1,0 +1,70 @@
+
+# ********* Virtual Environment ***********
+venv/
+.env/
+.venv/
+env/
+env3.*
+
+# ********* Environment Variables *********
+.env
+.env.*
+
+# ********* Python Bytecode ***************
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ********* Editor / IDE Configs **********
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.mypy_cache/
+
+# ********* Logs **************************
+*.log
+log.txt
+
+# ********* Databases / Local Storage *****
+*.sqlite3
+*.db
+*.json
+test.db
+
+# ********* Static / Media (if used) ******
+media/
+static/
+staticfiles/
+docs_build/
+docs.zip
+archive.zip
+
+# ********* Build / Dist ******************
+dist/
+build/
+site/
+
+# ********* Alembic Migrations ************
+alembic/versions/
+
+# ********* Test / Coverage ***************
+.coverage
+.coverage.*
+.tox/
+.nox/
+htmlcov/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# ********* Temporary / Local Files *******
+*~
+.*.sw?
+local_entrypoint.sh
+local_test.py
+
+# ********* Dependency Files (Optional) ***
+Pipfile.lock
+
+# ********* Other *************************
+.DS_Store

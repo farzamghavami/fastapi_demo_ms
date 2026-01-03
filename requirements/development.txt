@@ -1,0 +1,17 @@
+fastapi
+gunicorn
+uvicorn
+motor
+#pydantic
+pydantic-settings
+python-dotenv
+ujson
+
+grpcio
+grpcio-tools
+
+pyjwt
+cryptography
+blinker
+
+redis>=5.0.1
